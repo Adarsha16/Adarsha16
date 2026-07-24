@@ -25,7 +25,7 @@
 |**[ASL Translation System](<https://github.com/Pranaya-sht/ASL>)** | Real-time American Sign Language translation and learning platform. Features a hybrid Deep Learning engine (Conv1D + BiLSTM) via MediaPipe and an English-to-ASL NLP grammar glossizer. | `Next.js`, `FastAPI`, `TensorFlow`, `NLTK` |
 |**[Road Damage Detection](<https://github.com/Adarsha16/RoadDamageAutomation>)** | Automated road defect detection powered by a custom-trained YOLOv8 model, combined with an A* heuristic search algorithm to generate optimal repair plans. | `Python`, `YOLOv8`, `FastAPI`, `React` |
 |**[Tail-Risk AI System](<https://github.com/Adarsha16/butterfly_effect>)** | A quantitative financial dashboard combining traditional market indicators with chaos theory math (Lyapunov exponents) and 3D Phase Space Attractors. | `TypeScript`, `Next.js`, `Plotly 3D`, `Gemini AI` |
-|**[LL(1) Compiler Engine](<https://github.com/Adarsha16/compiler_project>)** | A top-down predictive parsing engine that programmatically left-factors context-free grammars, eliminates left-recursion, and computes FIRST/FOLLOW sets. | `Python`, `FastAPI`, `React` |
+|**[LL(1) Compiler Engine](<https://github.com/Adarsha16/compiler_project>)** | A top-down predictive parsing engine that programmatically left-factors context-free grammars, eliminates left-recursion, and computes FIRST/FOLLOW sets. Live Demo: <https://compiler-project-4p0x.onrender.com/>  | `Python`, `FastAPI`, `React` |
 
 ---
 
